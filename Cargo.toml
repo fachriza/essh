@@ -1,0 +1,16 @@
+[package]
+name = "essh"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+russh = { version = "0.55.0", features = ["rsa"] }
+tokio = { version = "1", features = ["full"] }
+anyhow = "1.0"
+diesel = { version = "2.3.0", features = ["sqlite", "returning_clauses_for_sqlite_3_35"] }
+clap = { version = "4.5.51", features = ["derive"] }
+log = "0.4.28"
+comfy-table = "7.2.1"
+chrono = { version = "0.4.20", default-features = false, features = ["clock", "std"] }
+termion = "4.0.6"
+tokio-fd = "0.3.0"
